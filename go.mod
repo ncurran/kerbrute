@@ -10,3 +10,5 @@ require (
 	golang.org/x/crypto v0.0.0-20201016220609-9e8e0b390897 // indirect
 	gopkg.in/check.v1 v1.0.0-20190902080502-41f04d3bba15 // indirect
 )
+
+replace github.com/ropnop/gokrb5/v8 => github.com/ncurran/gokrb5/v8 v8.0.0-20260601155536-64cc68162bef
